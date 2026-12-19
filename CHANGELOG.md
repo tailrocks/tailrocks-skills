@@ -1,5 +1,10 @@
 # Changelog
 
+## Rust moves out - 2026-12-20
+
+- Remove `tailrocks-rust-skills` from the catalog and the native catalogs. The skills are now the plugin `rust` in the marketplace `tailrocks/tailrocks-plugins`, and the old repository is archived.
+- The marketplace validator expects nine catalog entries.
+
 ## Taskrock moves out - 2026-11-26
 
 - Remove `tailrocks-taskrock-skills` from the catalog and the native catalogs. The skills are now the plugin `taskrock` in its own marketplace, `tailrocks/taskrock-plugins`.

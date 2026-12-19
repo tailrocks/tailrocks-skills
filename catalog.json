@@ -64,15 +64,6 @@
       "version": "0.29.4"
     },
     {
-      "description": "Strict Rust engineering workflows covering Axum, GraphQL, gRPC, TUI design, project baselines, review, refactoring, and remediation.",
-      "displayName": "Rust Skills",
-      "id": "tailrocks-rust-skills",
-      "private": false,
-      "repo": "tailrocks/tailrocks-rust-skills",
-      "rev": "b04fcb1c4b11242eca9e478bad19988560f7ddd5",
-      "version": "0.30.3"
-    },
-    {
       "description": "Clear technical English skill with Practical default and Strict ASD-STE100 Issue 9 profiles.",
       "displayName": "ASD-STE100: Clear Technical English",
       "id": "tailrocks-asd-ste100-skill",
