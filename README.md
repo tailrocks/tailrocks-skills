@@ -20,7 +20,6 @@ See [installation](docs/installation.md) and [host compatibility](docs/compatibi
 
 | Repository | Ownership |
 |---|---|
-| [tailrocks-rust-skills](https://github.com/tailrocks/tailrocks-rust-skills) | Rust, Axum, GraphQL, gRPC, terminal UI |
 | [tailrocks-typescript-skills](https://github.com/tailrocks/tailrocks-typescript-skills) | TypeScript, React, Bun, TanStack, web UI |
 | [tailrocks-macos-skills](https://github.com/tailrocks/tailrocks-macos-skills) | Swift, SwiftUI, Rust-core boundary, macOS and Liquid Glass, visual QA |
 | [tailrocks-repository-skills](https://github.com/tailrocks/tailrocks-repository-skills) | Repository management and pull-request lifecycle |

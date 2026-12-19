@@ -36,11 +36,6 @@
       "source": "https://github.com/tailrocks/tailrocks-code-quality-skills/commit/e16474b557f628636fc8afa14b911bfb78128fe2"
     },
     {
-      "displayName": "Rust Skills",
-      "id": "tailrocks-rust-skills",
-      "source": "https://github.com/tailrocks/tailrocks-rust-skills/commit/b04fcb1c4b11242eca9e478bad19988560f7ddd5"
-    },
-    {
       "displayName": "ASD-STE100: Clear Technical English",
       "id": "tailrocks-asd-ste100-skill",
       "source": "https://github.com/tailrocks/tailrocks-asd-ste100-skills/commit/8abf0be01a9dfeba623ddcd718254455c85f3015"
