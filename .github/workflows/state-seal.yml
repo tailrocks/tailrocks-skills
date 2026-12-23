@@ -48,7 +48,7 @@ jobs:
           fetch-depth: ${{ github.event_name == 'push' && '1' || '0' }}
           persist-credentials: "false"
       - name: Setup Mise
-        uses: jdx/mise-action@f5be966e4a917d54244728e6a5fdcd1d93a35e6c
+        uses: jdx/mise-action@409a78585f16b1cb5a75497118d8054c35839b01
         with:
           cache: "false"
           cache_save: "false"
@@ -124,7 +124,7 @@ jobs:
         with:
           persist-credentials: "false"
       - name: Setup Mise
-        uses: jdx/mise-action@f5be966e4a917d54244728e6a5fdcd1d93a35e6c
+        uses: jdx/mise-action@409a78585f16b1cb5a75497118d8054c35839b01
         with:
           cache: "false"
           cache_save: "false"
@@ -203,7 +203,7 @@ jobs:
         with:
           persist-credentials: "false"
       - name: Setup Mise
-        uses: jdx/mise-action@f5be966e4a917d54244728e6a5fdcd1d93a35e6c
+        uses: jdx/mise-action@409a78585f16b1cb5a75497118d8054c35839b01
         with:
           cache: "false"
           cache_save: "false"
@@ -279,7 +279,7 @@ jobs:
         with:
           persist-credentials: "false"
       - name: Setup Mise
-        uses: jdx/mise-action@f5be966e4a917d54244728e6a5fdcd1d93a35e6c
+        uses: jdx/mise-action@409a78585f16b1cb5a75497118d8054c35839b01
         with:
           cache: "false"
           cache_save: "false"
