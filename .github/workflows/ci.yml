@@ -50,7 +50,7 @@ jobs:
         with:
           persist-credentials: "false"
       - name: Run Alint
-        uses: asamarts/alint@d61e4c802b02ac811224b35c59a62cfe5176f4d0
+        uses: asamarts/alint@0fd3381b23e1860c2f54570f032eda0888d75746
         with:
           config: .alint.yml
           fail-on-warning: "true"
